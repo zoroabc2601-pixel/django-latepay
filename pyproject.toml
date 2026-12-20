@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "django-latepay"
+version = "0.1.1"
+description = "Statutory late-payment interest for UK/EU/DE B2B invoices inside Django: model mixin, admin claim export, and a latepay_report command, powered by statutory-interest and payterms"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Zoro" }]
+keywords = [
+    "django",
+    "late-payment",
+    "statutory-interest",
+    "invoicing",
+    "accounts-receivable",
+    "billing",
+    "uk",
+    "eu",
+    "germany",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Web Environment",
+    "Framework :: Django",
+    "Framework :: Django :: 4.2",
+    "Framework :: Django :: 5.0",
+    "Framework :: Django :: 5.1",
+    "Framework :: Django :: 5.2",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = [
+    "Django>=4.2,<6.0",
+    "statutory-interest>=0.1.0",
+    "payterms>=0.1.0",
+]
+
+[project.urls]
+# Placeholder owner handle: swapped for the maintainer's real GitHub
+# handle in one pass at first publication (see the portfolio
+# publish-readiness audit). Do not publish with these URLs as-is.
+Homepage = "https://github.com/zoroabc2601-pixel/django-latepay"
+Repository = "https://github.com/zoroabc2601-pixel/django-latepay"
+Issues = "https://github.com/zoroabc2601-pixel/django-latepay/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
